@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "on-primary-fixed-variant": "#3f465c", "tertiary-fixed-dim": "#4edea3", "surface-container": "#e5eeff", "surface-container-highest": "#d3e4fe", "surface-bright": "#f8f9ff", "secondary": "#006398", "surface": "#f8f9ff", "on-surface-variant": "#45464d", "on-tertiary-container": "#009668", "on-tertiary": "#ffffff", "on-tertiary-fixed": "#002113", "on-secondary-container": "#00476e", "on-secondary": "#ffffff", "on-error-container": "#93000a", "inverse-on-surface": "#eaf1ff", "on-secondary-fixed": "#001d31", "secondary-fixed": "#cce5ff", "primary-fixed": "#dae2fd", "primary-container": "#131b2e", "inverse-surface": "#213145", "surface-variant": "#d3e4fe", "primary": "#000000", "surface-container-low": "#eff4ff", "surface-container-high": "#dce9ff", "on-surface": "#0b1c30", "inverse-primary": "#bec6e0", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#005236", "error": "#ba1a1a", "primary-fixed-dim": "#bec6e0", "secondary-fixed-dim": "#93ccff", "surface-dim": "#cbdbf5", "tertiary-fixed": "#6ffbbe", "background": "#f8f9ff", "surface-tint": "#565e74", "on-primary-container": "#7c839b", "secondary-container": "#5bb8fe", "tertiary": "#000000", "on-background": "#0b1c30", "tertiary-container": "#002113", "on-primary-fixed": "#131b2e", "on-secondary-fixed-variant": "#004b73", "outline-variant": "#c6c6cd", "outline": "#76777d", "on-error": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xl": "2.5rem", "margin-mobile": "1rem", "space-lg": "1.5rem", "space-md": "1rem", "gutter-mobile": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin": "2rem", "gutter": "1.5rem" }, "fontFamily": { "body-lg": [ "Inter" ], "display-lg": [ "Inter" ], "title-md": [ "Inter" ], "headline-lg-mobile": [ "Inter" ], "display-lg-mobile": [ "Inter" ], "headline-sm": [ "Inter" ], "headline-lg": [ "Inter" ], "body-md": [ "Inter" ], "label-badge": [ "JetBrains Mono" ], "title-sm": [ "Inter" ], "label-sm": [ "Inter" ], "headline-md": [ "Inter" ], "label-code": [ "JetBrains Mono" ], "body-sm": [ "Inter" ] }, "fontSize": { "body-lg": [ "16px", { "lineHeight": "26px", "fontWeight": "400" } ], "display-lg": [ "48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "title-md": [ "16px", { "lineHeight": "24px", "fontWeight": "600" } ], "headline-lg-mobile": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "display-lg-mobile": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "800" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "body-md": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "label-badge": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "title-sm": [ "14px", { "lineHeight": "20px", "fontWeight": "600" } ], "label-sm": [ "11px", { "lineHeight": "14px", "fontWeight": "500" } ], "headline-md": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "label-code": [ "13px", { "lineHeight": "18px", "fontWeight": "500" } ], "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface tracking-tight leading-tight">INSUCO <span class="text-on-surface-variant font-body-sm text-body-sm font-normal">— Especialidad Programación</span></span><span class="font-body-sm text-body-sm text-on-surface-variant">Sistemas Operativos · Prof. Álvaro Tabilo</span></div><span class="hidden sm:inline-flex items-center px-space-sm py-space-xs rounded bg-surface-container text-on-surface font-label-badge text-label-badge uppercase">3° Medio 2026</span></div><nav class="hidden xl:flex items-center gap-space-xs p-space-xs rounded-lg" data-active-classes="bg-primary-container text-on-primary font-title-sm text-title-sm"><a class="px-space-sm py-space-xs rounded text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container hover:text-on-surface transition-colors" data-path="inicio" href="#inicio">Inicio</a><a class="px-space-sm py-space-xs rounded text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container hover:text-on-surface transition-colors" data-path="proyecto" href="#proyecto">Proyecto</a><a class="px-space-sm py-space-xs rounded text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container hover:text-on-surface transition-colors" data-path="los-11-proyectos" href="#proyectos">Los 11 Proyectos</a><a class="px-space-sm py-space-xs rounded text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container hover:text-on-surface transition-colors" data-path="evaluacion" href="#evaluacion">Evaluación</a><a class="px-space-sm py-space-xs rounded text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container hover:text-on-surface transition-colors" data-path="evidencias" href="#evidencias">Evidencias</a><a class="px-space-sm py-space-xs rounded text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container hover:text-on-surface transition-colors" data-path="recursos" href="#recursos">Recursos</a><a class="px-space-sm py-space-xs rounded text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container hover:text-on-surface transition-colors" data-path="bibliografia" href="#bibliografia">Bibliografía</a><a class="px-space-sm py-space-xs rounded text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container hover:text-on-surface transition-colors" data-path="contacto" href="#contacto">Contacto</a></nav><div class="flex items-center gap-space-md"><div class="hidden md:flex flex-col text-right"><span class="font-label-badge text-label-badge text-on-surface">PORTAL ACADÉMICO</span><span class="font-body-sm text-body-sm text-on-surface-variant">Cohorte 2026</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<!-- SECCIÓN 1: INICIO / PORTADA (#inicio) -->
+<section class="relative w-full overflow-hidden bg-gradient-to-b from-surface via-surface-container-low to-surface py-space-xl" id="inicio">
+<div class="max-w-[1440px] mx-auto px-margin">
+<!-- Metadatos de Cabecera en formato Chips Monospaciados -->
+<div class="flex flex-wrap items-center gap-space-xs mb-space-lg">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded bg-primary-container text-on-primary font-label-badge text-label-badge uppercase tracking-wider">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed">terminal</span>
+          Sistemas Operativos
+        </span>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded bg-surface-container text-secondary font-label-badge text-label-badge uppercase">
+          Especialidad: Programación (TP)
+        </span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded bg-surface-container text-on-surface-variant font-label-badge text-label-badge">
+          3.º Medio 2026
+        </span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded bg-surface-container text-on-surface-variant font-label-badge text-label-badge">
+          11 Grupos Técnicos
+        </span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded bg-surface-container text-on-surface-variant font-label-badge text-label-badge">
+          Docente: Prof. Álvaro Tabilo
+        </span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded bg-surface-container-highest text-on-surface font-label-badge text-label-badge">
+          INSUCO
+        </span>
+</div>
+<!-- Título Principal y Subtítulo con jerarquía editorial -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start mb-space-xl">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<span class="font-label-badge text-label-badge text-secondary uppercase tracking-widest font-semibold flex items-center gap-2">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary"></span>
+            PORTAL CURRICULAR &amp; REPOSITORIO DE PROYECTOS INTEGRADOS
+          </span>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight leading-tight">
+            Proyecto Integrador — <br class="hidden sm:inline"/>
+<span class="text-secondary">Sistemas Operativos</span>
+</h1>
+<p class="font-headline-sm text-headline-sm text-on-surface-variant font-medium">
+            11 sitios web técnicos creados con apoyo de inteligencia artificial
+          </p>
+<!-- 3 párrafos de presentación detallada -->
+<div class="flex flex-col gap-space-sm mt-space-sm text-on-surface-variant font-body-lg text-body-lg leading-relaxed">
+<p>
+              El <strong>Proyecto Integrador de Sistemas Operativos</strong> constituye un hito pedagógico articulado para el nivel de 3.º Medio en la especialidad de Programación del Instituto Superior de Comercio (INSUCO). Esta iniciativa vincula de forma directa las bases teóricas de la arquitectura de sistemas con el desarrollo práctico de plataformas web documentales, permitiendo a las y los estudiantes experimentar de primera mano la administración técnica en entornos reales.
+            </p>
+<p>
+              Organizados en 11 equipos de ingeniería autónomos, los estudiantes asumen la responsabilidad técnica de investigar, probar en laboratorio y sistematizar áreas críticas como la virtualización de hipervisores, la gestión de shells por lotes (PowerShell y Bash), la configuración segura de servicios de red IPv4/IPv6, el bastionado de permisos ACL y la auditoría de registros de fallas de infraestructura.
+            </p>
+<p>
+              Este proceso formativo fomenta intencionadamente el uso asistido y crítico de herramientas modernas de Inteligencia Artificial generativa. A través del prompt engineering y la iteración colaborativa, cada equipo no solo resolvió problemas complejos de configuración, sino que además diseñó, redactó y publicó un artefacto digital transferible que demuestra su competencia laboral Técnico-Profesional (EMTP).
+            </p>
+</div>
+<!-- Botones de Llamado a la Acción -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-md">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm shadow-md hover:bg-inverse-surface hover:shadow-lg transition-all" href="#proyectos">
+<span>Explorar los 11 Proyectos Web</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-md rounded bg-surface-container-high text-on-surface font-title-sm text-title-sm hover:bg-surface-container-highest transition-colors" href="#evaluacion">
+<span class="material-symbols-outlined text-[18px]">fact_check</span>
+<span>Ver Criterios de Evaluación</span>
+</a>
+</div>
+</div>
+<!-- Panel Lateral: Métricas Rápidas y Tarjeta de Contexto -->
+<div class="lg:col-span-4 flex flex-col gap-gutter">
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-lowest">
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase">Estatus Académico</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-tertiary-fixed/30 text-on-tertiary-container font-label-badge text-label-badge font-semibold">
+                EN EVALUACIÓN
+              </span>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<div class="flex flex-col p-space-sm rounded bg-surface-container-low">
+<span class="font-label-badge text-label-badge text-on-surface-variant">GRUPOS</span>
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">11</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sitios desplegados</span>
+</div>
+<div class="flex flex-col p-space-sm rounded bg-surface-container-low">
+<span class="font-label-badge text-label-badge text-on-surface-variant">OBJETIVOS</span>
+<span class="font-headline-lg text-headline-lg text-secondary font-bold">OA1/OA2</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mineduc EMTP</span>
+</div>
+<div class="flex flex-col p-space-sm rounded bg-surface-container-low">
+<span class="font-label-badge text-label-badge text-on-surface-variant">LABORATORIOS</span>
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">100%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pruebas POSIX/NT</span>
+</div>
+<div class="flex flex-col p-space-sm rounded bg-surface-container-low">
+<span class="font-label-badge text-label-badge text-on-surface-variant">EVALUACIÓN</span>
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">100 pts</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">70 Grp + 30 Ind</span>
+</div>
+</div>
+<!-- Terminal Mockup de bienvenida -->
+<div class="p-space-sm rounded bg-primary-container text-on-primary font-label-code text-label-code flex flex-col gap-1">
+<div class="flex items-center gap-1.5 pb-1 opacity-70">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container"></span>
+<span class="ml-2 font-label-badge text-label-badge opacity-75">bash — insuco-so-kernel</span>
+</div>
+<div class="text-tertiary-fixed-dim font-bold">$ ./verificar_proyectos.sh --cohort 2026</div>
+<div class="text-surface-container text-body-sm">&gt; Analizando 11 repositorios técnicos...</div>
+<div class="text-surface-container text-body-sm">&gt; Servidores: Online | ACLs: Configuradas</div>
+<div class="text-tertiary-fixed text-body-sm">&gt; Estado: Listo para defensa y rúbrica pública.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 2: PRESENTACIÓN DEL PROYECTO (#proyecto) -->
+<section class="w-full py-space-xl bg-surface-container-lowest" id="proyecto">
+<div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-xl">
+<!-- Encabezado de Sección -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-badge text-label-badge text-secondary uppercase font-semibold">Marco Curricular &amp; Pedagógico</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Presentación del Proyecto y Objetivos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+          Estructura curricular de la especialidad Técnico Profesional, orientada a la adquisición de competencias transferibles de administración de sistemas, automatización y despliegue.
+        </p>
+</div>
+<!-- Tarjeta Destacada: Objetivo General -->
+<div class="p-space-lg rounded-xl bg-surface-container-low shadow-sm flex flex-col md:flex-row gap-space-lg items-start">
+<div class="w-12 h-12 rounded-lg bg-secondary flex items-center justify-center shrink-0 text-on-secondary shadow">
+<span class="material-symbols-outlined text-[28px]">flag</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-badge text-label-badge text-secondary font-bold uppercase tracking-wider">Objetivo General de la Actividad Integradora</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+            Construcción Colaborativa de Soluciones Documentales y Operativas de Sistemas
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Desarrollar y documentar mediante plataformas web accesibles y dinámicas, once soluciones técnicas exhaustivas correspondientes al programa de estudio de Sistemas Operativos. Los equipos aplican metodologías de resolución de problemas informáticos, configuración de entornos virtuales y físicos, junto con la síntesis asistida por modelos avanzados de Inteligencia Artificial, preparando al estudiante para los requerimientos del sector productivo de TI.
+          </p>
+</div>
+</div>
+<!-- Desglose de Aprendizajes Esperados (OA1 / AE1 y OA2 / AE2) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- OA1 / AE1 Card -->
+<div class="p-space-lg rounded-xl bg-surface shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-space-xs rounded bg-surface-container-highest text-on-surface font-label-badge text-label-badge font-bold">
+                OA 1 · APRENDIZAJE ESPERADO 1 (AE1)
+              </span>
+<span class="font-label-badge text-label-badge text-on-surface-variant">4 GRUPOS DIRECTOS</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-bold">
+              Configuración, Comandos y Administración del Sistema Operativo
+            </h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Instala, configura, parametriza y administra sistemas operativos monousuario y multiusuario, optimizando el rendimiento de los recursos de hardware y software según manuales técnicos.
+            </p>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-start gap-space-xs text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0 mt-0.5">check_circle</span>
+<span><strong>Criterio 1.1:</strong> Prepara el entorno de virtualización e instalación de sistemas según requerimientos funcionales.</span>
+</div>
+<div class="flex items-start gap-space-xs text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0 mt-0.5">check_circle</span>
+<span><strong>Criterio 1.2:</strong> Realiza particionado, formateo e instalación limpia considerando configuraciones de arranque UEFI/BIOS.</span>
+</div>
+<div class="flex items-start gap-space-xs text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0 mt-0.5">check_circle</span>
+<span><strong>Criterio 1.3:</strong> Emplea interfaces de línea de comandos (CLI) y scripting para la optimización de procesos y hardware.</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-low rounded p-space-sm">
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase">Grupos Asignados: </span>
+<span class="font-label-code text-label-code text-secondary font-semibold">Grupo 1, Grupo 2, Grupo 3, Grupo 4 (y G10 compartido)</span>
+</div>
+</div>
+<!-- OA2 / AE2 Card -->
+<div class="p-space-lg rounded-xl bg-surface shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-space-xs rounded bg-surface-container-highest text-on-surface font-label-badge text-label-badge font-bold">
+                OA 2 · APRENDIZAJE ESPERADO 2 (AE2)
+              </span>
+<span class="font-label-badge text-label-badge text-on-surface-variant">6 GRUPOS DIRECTOS</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-bold">
+              Configuración de Redes, Servicios, Servidores y Seguridad
+            </h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Configura conexiones de red locales, servicios de comunicación, políticas de seguridad perimetral y administración de cuentas de usuario de acuerdo con normativas y estándares de la organización.
+            </p>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-start gap-space-xs text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0 mt-0.5">check_circle</span>
+<span><strong>Criterio 2.1:</strong> Despliega roles de servidores, permisos de acceso discrecional (ACL) y gestión de identidades locales.</span>
+</div>
+<div class="flex items-start gap-space-xs text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0 mt-0.5">check_circle</span>
+<span><strong>Criterio 2.2:</strong> Conecta periféricos, implementa direccionamiento IP y comparte recursos de almacenamiento en red.</span>
+</div>
+<div class="flex items-start gap-space-xs text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0 mt-0.5">check_circle</span>
+<span><strong>Criterio 2.3:</strong> Aplica mecanismos de hardening, respaldos y procedimientos de contingencia ante eventos adversos.</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-low rounded p-space-sm">
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase">Grupos Asignados: </span>
+<span class="font-label-code text-label-code text-secondary font-semibold">Grupo 5, Grupo 6, Grupo 7, Grupo 8, Grupo 9, Grupo 11 (y G10 compartido)</span>
+</div>
+</div>
+</div>
+<!-- Fases de la Metodología Técnico Profesional (4 Pasos) -->
+<div class="flex flex-col gap-space-md pt-space-md">
+<div class="flex flex-col">
+<span class="font-label-badge text-label-badge text-secondary font-bold uppercase">Proceso de Aprendizaje Activo</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Fases de la Metodología TP Aplicada</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Fase 1 -->
+<div class="p-space-md rounded-lg bg-surface flex flex-col gap-space-xs shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-badge text-label-badge px-2 py-0.5 rounded bg-surface-container font-bold text-secondary">FASE 01</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">menu_book</span>
+</div>
+<h5 class="font-title-sm text-title-sm text-on-surface font-bold">Investigación Técnica</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Revisión rigurosa de documentación de estándares (RFC, kernel Linux, documentación oficial Microsoft) y delimitación conceptual del tema del grupo.
+            </p>
+</div>
+<!-- Fase 2 -->
+<div class="p-space-md rounded-lg bg-surface flex flex-col gap-space-xs shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-badge text-label-badge px-2 py-0.5 rounded bg-surface-container font-bold text-secondary">FASE 02</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">psychology</span>
+</div>
+<h5 class="font-title-sm text-title-sm text-on-surface font-bold">Experimentación con IA</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Generación de prompts especializados, asistencia en redacción de comandos complejos, diagramación y síntesis pedagógica para la audiencia.
+            </p>
+</div>
+<!-- Fase 3 -->
+<div class="p-space-md rounded-lg bg-surface flex flex-col gap-space-xs shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-badge text-label-badge px-2 py-0.5 rounded bg-surface-container font-bold text-secondary">FASE 03</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">laptop_chromebook</span>
+</div>
+<h5 class="font-title-sm text-title-sm text-on-surface font-bold">Laboratorio &amp; Despliegue</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Pruebas reales en máquinas virtuales y terminales físicas, captura de evidencias y maquetación del sitio web técnico independiente.
+            </p>
+</div>
+<!-- Fase 4 -->
+<div class="p-space-md rounded-lg bg-surface flex flex-col gap-space-xs shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-badge text-label-badge px-2 py-0.5 rounded bg-surface-container font-bold text-secondary">FASE 04</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">co_present</span>
+</div>
+<h5 class="font-title-sm text-title-sm text-on-surface font-bold">Publicación &amp; Defensa</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Lanzamiento del portal, presentación presencial frente al curso, resolución de preguntas docentes y evaluación formativa entre pares.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 3: LOS 11 PROYECTOS (#proyectos) - NÚCLEO DEL SITIO -->
+<section class="w-full py-space-xl bg-surface" id="proyectos">
+<div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-xl">
+<!-- Cabecera de Sección con Barra de Filtro Interactivo -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-badge text-label-badge text-secondary font-bold uppercase tracking-wider">Repositorio Central de Sitios</span>
+<h2 class="font-display-lg text-display-lg text-on-surface font-bold">Los 11 Proyectos Técnicos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Explora las plataformas web creadas por cada equipo. Filtra por Aprendizaje Esperado curricular o navega la matriz completa consolidada.
+          </p>
+</div>
+<!-- Filtros Rápidos (Control JS interactivo) -->
+<div class="inline-flex p-1 rounded-lg bg-surface-container-high self-start lg:self-auto" id="filter-container">
+<button class="filter-btn px-space-md py-space-xs rounded font-title-sm text-title-sm bg-primary text-on-primary shadow-sm transition-all" data-filter="all" type="button">
+            Todos (11)
+          </button>
+<button class="filter-btn px-space-md py-space-xs rounded font-title-sm text-title-sm text-on-surface-variant hover:text-on-surface transition-all" data-filter="oa1" type="button">
+            OA1 / AE1 (4)
+          </button>
+<button class="filter-btn px-space-md py-space-xs rounded font-title-sm text-title-sm text-on-surface-variant hover:text-on-surface transition-all" data-filter="oa2" type="button">
+            OA2 / AE2 (6)
+          </button>
+<button class="filter-btn px-space-md py-space-xs rounded font-title-sm text-title-sm text-on-surface-variant hover:text-on-surface transition-all" data-filter="ambos" type="button">
+            Integrado (1)
+          </button>
+</div>
+</div>
+<!-- Rejilla de las 11 Tarjetas de Proyecto -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter" id="projects-grid">
+<!-- Tarjeta 1 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa1">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 01</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA1 / AE1 · Criterio 1.3</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Administración de comandos CMD, PowerShell y Shell
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Dominio de consolas, automatización de scripts por lotes y gestión avanzada del sistema mediante CLI. Incluye comandos nativos de diagnóstico y automatización bash.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: Windows / Bash Script</span>
+<span class="font-label-code text-label-code text-secondary">g1-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_1]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 1</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 2 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa1">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 02</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA1 / AE1 · Criterio 1.1</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Virtualización e instalación de máquinas virtuales
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Creación de entornos virtuales con VirtualBox/VMware, aprovisionamiento de recursos de cómputo, instantáneas (snapshots) y despliegues aislados de prueba.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: Hypervisor / VM</span>
+<span class="font-label-code text-label-code text-secondary">g2-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_2]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 2</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 3 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa1">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 03</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA1 / AE1 · Criterio 1.2</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Instalación de sistemas operativos locales
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Particionado de discos (GPT/MBR), arranque dual UEFI/BIOS con GRUB, medios booteables y guías paso a paso de instalación limpia de Linux y Windows.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: UEFI / Dual Boot</span>
+<span class="font-label-code text-label-code text-secondary">g3-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_3]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 3</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 4 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa1">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 04</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA1 / AE1 · Criterio 1.3</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Administración de hardware y optimización
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Diagnóstico de rendimiento en tiempo real, monitoreo de RAM y procesador, gestión de controladores (drivers) y benchmarking comparativo de hardware.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: Kernel Telemetry</span>
+<span class="font-label-code text-label-code text-secondary">g4-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_4]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 4</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 5 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa2">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 05</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA2 / AE2 · Criterio 2.2</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Redes y configuración de equipos
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Direccionamiento estático y dinámico IPv4/IPv6, configuración de interfaces NIC, resolución DNS, máscaras de subred y pruebas de conectividad ICMP.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: TCP/IP &amp; Subnetting</span>
+<span class="font-label-code text-label-code text-secondary">g5-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_5]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 5</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 6 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa2">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 06</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA2 / AE2 · Criterio 2.1</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Instalación y configuración de servidores
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Despliegue de servicios esenciales HTTP (Nginx/Apache), SSH remoto seguro, FTP de archivos y administración básica de roles de servidor en Linux/Windows.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: Linux / Nginx / SSH</span>
+<span class="font-label-code text-label-code text-secondary">g6-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_6]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 6</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 7 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa2">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 07</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA2 / AE2 · Criterio 2.1</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Administración de usuarios, grupos y permisos ACL
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Políticas de seguridad local, directivas de contraseñas, permisos POSIX (chmod/chown), listas de control de acceso (ACLs) y jerarquía de privilegios de usuario.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: Auth / ACLs / IAM</span>
+<span class="font-label-code text-label-code text-secondary">g7-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_7]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 7</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 8 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa2">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 08</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA2 / AE2 · Criterio 2.2</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Periféricos y dispositivos de comunicación
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Conexión e instalación de hardware I/O, puertos serie/USB, adaptadores de comunicación, administración de colas y solución de conflictos de controladores.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: Drivers &amp; I/O Buses</span>
+<span class="font-label-code text-label-code text-secondary">g8-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_8]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 8</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 9 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa2">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 09</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA2 / AE2 · Criterio 2.3</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Seguridad, actualizaciones e integridad del sistema
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Técnicas de bastionado (hardening), políticas de copias de seguridad periódicas automatizadas, cortafuegos de red y mitigación de vulnerabilidades conocidas.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: Firewalls &amp; Backup</span>
+<span class="font-label-code text-label-code text-secondary">g9-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_9]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 9</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 10 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="ambos">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 10</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary-container/30 text-on-secondary-container font-label-badge text-label-badge">OA1 y OA2 · Múltiples AE</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Mantenimiento y solución de problemas
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Protocolos estructurados de soporte técnico L1/L2, análisis de logs del visor de eventos, resolución de cuellos de botella y planes de recuperación.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: Event Viewer &amp; Syslog</span>
+<span class="font-label-code text-label-code text-secondary">g10-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_10]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 10</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+<!-- Tarjeta 11 -->
+<article class="project-card flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all" data-category="oa2">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface font-label-badge text-label-badge font-bold">GRUPO 11</span>
+<span class="px-space-sm py-0.5 rounded bg-secondary/10 text-secondary font-label-badge text-label-badge">OA2 / AE2 · Criterio 2.1-2.3</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+              Servicios de red y recursos compartidos
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Carpetas compartidas SMB/NFS en red local, asignación de permisos de red vs permisos NTFS, servidores de impresión compartidos y almacenamiento centralizado.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Stack: Samba / SMB / NFS</span>
+<span class="font-label-code text-label-code text-secondary">g11-insuco.site</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="[URL_GRUPO_11]" rel="noopener noreferrer" target="_blank">
+<span>Ir al sitio del Grupo 11</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</article>
+</div>
+<!-- Tabla Consolidada Completa con Scroll Horizontal -->
+<div class="flex flex-col gap-space-md mt-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Matriz Consolidada de Proyectos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Resumen tabular curricular para revisión rápida del equipo docente y directivo.</p>
+</div>
+<span class="font-label-badge text-label-badge text-on-surface-variant hidden sm:inline">11 REGISTROS VINCULADOS</span>
+</div>
+<div class="w-full overflow-x-auto rounded-xl bg-surface-container-lowest shadow-sm">
+<table class="w-full text-left border-collapse min-w-[760px]">
+<thead>
+<tr class="bg-surface-container-low font-label-badge text-label-badge text-on-surface-variant uppercase tracking-wider">
+<th class="py-space-md px-space-lg">Grupo</th>
+<th class="py-space-md px-space-lg">Tema Asignado</th>
+<th class="py-space-md px-space-lg">Objetivo / AE</th>
+<th class="py-space-md px-space-lg">Criterio</th>
+<th class="py-space-md px-space-lg text-right">Enlace al Proyecto</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low font-body-sm text-body-sm text-on-surface">
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 01</td>
+<td class="py-space-md px-space-lg font-medium">Administración de comandos CMD, PowerShell y Shell</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA1 / AE1</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">1.3</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_1]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_1] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 02</td>
+<td class="py-space-md px-space-lg font-medium">Virtualización e instalación de máquinas virtuales</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA1 / AE1</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">1.1</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_2]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_2] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 03</td>
+<td class="py-space-md px-space-lg font-medium">Instalación de sistemas operativos locales</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA1 / AE1</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">1.2</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_3]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_3] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 04</td>
+<td class="py-space-md px-space-lg font-medium">Administración de hardware y optimización</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA1 / AE1</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">1.3</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_4]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_4] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 05</td>
+<td class="py-space-md px-space-lg font-medium">Redes y configuración de equipos</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA2 / AE2</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">2.2</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_5]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_5] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 06</td>
+<td class="py-space-md px-space-lg font-medium">Instalación y configuración de servidores</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA2 / AE2</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">2.1</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_6]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_6] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 07</td>
+<td class="py-space-md px-space-lg font-medium">Administración de usuarios, grupos y permisos ACL</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA2 / AE2</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">2.1</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_7]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_7] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 08</td>
+<td class="py-space-md px-space-lg font-medium">Periféricos y dispositivos de comunicación</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA2 / AE2</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">2.2</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_8]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_8] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 09</td>
+<td class="py-space-md px-space-lg font-medium">Seguridad, actualizaciones e integridad del sistema</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA2 / AE2</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">2.3</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_9]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_9] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 10</td>
+<td class="py-space-md px-space-lg font-medium">Mantenimiento y solución de problemas</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-secondary-container/20 font-label-badge text-label-badge">OA1 / OA2</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">1.3, 2.2, 2.3</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_10]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_10] ↗</a></td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/70 transition-colors">
+<td class="py-space-md px-space-lg font-label-code text-label-code font-bold text-on-surface">Grupo 11</td>
+<td class="py-space-md px-space-lg font-medium">Servicios de red y administración de recursos compartidos</td>
+<td class="py-space-md px-space-lg"><span class="px-2 py-0.5 rounded bg-surface-container font-label-badge text-label-badge">OA2 / AE2</span></td>
+<td class="py-space-md px-space-lg text-on-surface-variant">2.1, 2.2, 2.3</td>
+<td class="py-space-md px-space-lg text-right"><a class="font-label-code text-label-code text-secondary hover:underline font-semibold" href="[URL_GRUPO_11]" rel="noopener noreferrer" target="_blank">Abrir sitio [URL_GRUPO_11] ↗</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 4: CRITERIOS DE EVALUACIÓN (#evaluacion) -->
+<section class="w-full py-space-xl bg-surface-container-lowest" id="evaluacion">
+<div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-xl">
+<!-- Encabezado -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-badge text-label-badge text-secondary font-bold uppercase">Sistema de Evaluación y Rúbricas</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Criterios de Evaluación y Ponderaciones</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+          El proceso evaluativo equilibra el producto grupal de ingeniería con el rigor individual y la defensa oral demostrativa en laboratorio.
+        </p>
+</div>
+<!-- Cuadro Comparativo Rúbrica Grupal vs Individual -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+<!-- Bloque Grupal (70 pts) -->
+<div class="lg:col-span-7 p-space-lg rounded-xl bg-surface shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary">groups</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Rúbrica Grupal</h3>
+</div>
+<span class="px-space-sm py-space-xs rounded bg-surface-container-highest text-on-surface font-label-badge text-label-badge font-bold">
+                70 PUNTOS TOTALES
+              </span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="p-space-md rounded bg-surface-container-lowest flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">1. Calidad Técnica del Contenido</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Precisión en comandos, exactitud conceptual y rigurosidad técnica.</span>
+</div>
+<span class="font-label-code text-label-code text-secondary font-bold px-2 py-1 rounded bg-surface-container">25 pts</span>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">2. Funcionalidad del Sitio Web</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Diseño intuitivo, navegación fluida, enlaces operativos y adaptabilidad.</span>
+</div>
+<span class="font-label-code text-label-code text-secondary font-bold px-2 py-1 rounded bg-surface-container">20 pts</span>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">3. Integración y Soporte de IA Documentado</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Evidencia de prompts, criterio de iteración y análisis ético del resultado.</span>
+</div>
+<span class="font-label-code text-label-code text-secondary font-bold px-2 py-1 rounded bg-surface-container">15 pts</span>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">4. Defensa Presencial y Trabajo Colaborativo</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Coordinación de equipo, orden expositivo y puntualidad de entrega.</span>
+</div>
+<span class="font-label-code text-label-code text-secondary font-bold px-2 py-1 rounded bg-surface-container">10 pts</span>
+</div>
+</div>
+</div>
+<!-- Barra de Proporción Visual -->
+<div class="pt-space-md mt-space-md">
+<div class="flex justify-between font-label-badge text-label-badge text-on-surface-variant mb-1">
+<span>Ponderación Grupal</span>
+<span>70% de la Calificación Global</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 70%;"></div>
+</div>
+</div>
+</div>
+<!-- Bloque Individual (30 pts) -->
+<div class="lg:col-span-5 p-space-lg rounded-xl bg-surface shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary">person_check</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Rúbrica Individual</h3>
+</div>
+<span class="px-space-sm py-space-xs rounded bg-surface-container-highest text-on-surface font-label-badge text-label-badge font-bold">
+                30 PUNTOS TOTALES
+              </span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="p-space-md rounded bg-surface-container-lowest flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">1. Dominio Temático Individual</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Claridad y solvencia técnica al responder preguntas docentes durante la defensa.</span>
+</div>
+<span class="font-label-code text-label-code text-secondary font-bold px-2 py-1 rounded bg-surface-container">15 pts</span>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">2. Bitácora de Laboratorio y Rol Específico</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Registro cronológico de aportes, commits, resolución de errores asignados.</span>
+</div>
+<span class="font-label-code text-label-code text-secondary font-bold px-2 py-1 rounded bg-surface-container">15 pts</span>
+</div>
+</div>
+</div>
+<!-- Barra de Proporción Visual -->
+<div class="pt-space-md mt-space-md">
+<div class="flex justify-between font-label-badge text-label-badge text-on-surface-variant mb-1">
+<span>Ponderación Individual</span>
+<span>30% de la Calificación Global</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 30%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Nota Aclaratoria Oficial -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start gap-space-md">
+<span class="material-symbols-outlined text-[24px] text-secondary shrink-0 mt-0.5">info</span>
+<div class="flex flex-col gap-space-xs">
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Nota Aclaratoria y Validez Normativa</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Este portal muestra el resumen oficial normativo de ponderaciones. El desglose pormenorizado por indicadores de logro específicos, descriptores de desempeño (Destacado, Habilitado, En Desarrollo e Inicial) y escalas de conversión a escala de notas 1.0 a 7.0 se gestiona directamente en la pauta interna de evaluación del docente Álvaro Tabilo en el libro de clases institucional.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 5: GALERÍA / EVIDENCIAS DEL PROYECTO (#evidencias) -->
+<section class="w-full py-space-xl bg-surface" id="evidencias">
+<div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-xl">
+<!-- Encabezado -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-badge text-label-badge text-secondary font-bold uppercase">Trabajo de Campo en Laboratorio</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Evidencias del Proceso de Aprendizaje</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+          Registro gráfico estructurado que respalda la ejecución práctica realizada por los alumnos en la sala de computación de la especialidad.
+        </p>
+</div>
+<!-- 4 Contenedores de Evidencias con Marcadores Visuales -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Evidencia 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="w-full h-56 rounded-lg bg-surface-container-high flex flex-col items-center justify-center p-space-md text-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 transition-transform duration-300" data-alt="High tech terminal screen showing command line execution of Bash and PowerShell scripts with green monospace font output on dark background with system diagnostic details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVWJHQWM9w6srmuKXfBVavkdRVgOCDig2uurCyv5MR8YqpOsaekdfdnVA69nCc0fcNRZcYlZG9tOI3tvY_LKBLiWf-BYeL16kCCcxt-Q9YfNEwfXLBdSJwA7Y3g5xPfqihuySqPhL6AqV3nYD2cHJq_S_rdqYzR8EjlWSh2YGcmXefl00iEyh_FKysugUtOoxM9s3phegBTIOZv18sEZ_PGdWB8PLHjfUxKoI377A"/>
+<div class="relative z-10 flex flex-col items-center gap-space-xs p-space-sm rounded bg-surface-container-lowest/90 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[28px] text-secondary">terminal</span>
+<span class="font-label-code text-label-code font-bold text-on-surface">[Captura_Laboratorio_1: Pruebas de terminal y scripts]</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sesión práctica: Automatización por lotes en PowerShell y Bash</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-badge text-label-badge px-2 py-0.5 rounded bg-surface-container font-semibold">EVIDENCIA 01</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Dominio de CLI &amp; Scripting</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Demuestra la capacidad de los estudiantes para prescindir de la interfaz gráfica y realizar tareas administrativas críticas, filtrado de salidas estándar con grep/Select-String y ejecución controlada de scripts con parámetros dinámicos.
+            </p>
+</div>
+</div>
+<!-- Evidencia 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="w-full h-56 rounded-lg bg-surface-container-high flex flex-col items-center justify-center p-space-md text-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 transition-transform duration-300" data-alt="Desktop computer screen showing multiple running virtual machines in Oracle VirtualBox and VMware workstation simultaneously running Ubuntu Linux and Windows server interfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACTdWOxPZ2bwtSGdMuYKdEP_cXQmaCFEMiqF44ZqcqcnhFTy3a6elj7Q7_FfDfsabrpPWtObj6by5d9M5gAP7soGeITxgg2n80HqNyziD3CQqAicWJ_8nYtHQT-nhcjvDZSaDdHk71Nfofk0zQz38GuuKhckTu0IEkNnjJYTMhu_w_GKAJrsPcccniNu3RibtwU2ViTXKL9VUjXrdt8r6J_n0T518O7ePjxEPSJoE"/>
+<div class="relative z-10 flex flex-col items-center gap-space-xs p-space-sm rounded bg-surface-container-lowest/90 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[28px] text-secondary">memory</span>
+<span class="font-label-code text-label-code font-bold text-on-surface">[Captura_Laboratorio_2: Máquinas virtuales en ejecución]</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sesión práctica: Hipervisores de Tipo 2 e instalación de imágenes ISO</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-badge text-label-badge px-2 py-0.5 rounded bg-surface-container font-semibold">EVIDENCIA 02</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Aislamiento &amp; Virtualización</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Comprueba el aprovisionamiento de memoria virtual, núcleos asignados de CPU y almacenamiento dinámico para validar entornos aislados sin comprometer los equipos físicos del liceo.
+            </p>
+</div>
+</div>
+<!-- Evidencia 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="w-full h-56 rounded-lg bg-surface-container-high flex flex-col items-center justify-center p-space-md text-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 transition-transform duration-300" data-alt="Network engineering classroom setup with Ethernet cables, network switch, router configuration and diagnostic ping latency test terminal outputs in high resolution" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuv4mWIqkdifuGZM4txobxVpM4Bg58xS5rGEOqYkx1ynapMqSLUZkFRqSDE2w07-oKEvud63CCYkvVR7z3DlBXinjZ7YQGp_JIKPKVSzWUth9kozMWEir_Tg5V4m11CAnQAKFh6BMw9sFh8brhsO44Kk24ce6ptyaj_p6LRAz-1HOCbOJauW1NT_X7IEZPYTTzNEFsnTc9UptHBc7QatsLq_qyQrUslDS8ra4JOCA"/>
+<div class="relative z-10 flex flex-col items-center gap-space-xs p-space-sm rounded bg-surface-container-lowest/90 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[28px] text-secondary">lan</span>
+<span class="font-label-code text-label-code font-bold text-on-surface">[Captura_Laboratorio_3: Configuración de red y ping]</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sesión práctica: Asignación de IP estática y resolución de puertas de enlace</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-badge text-label-badge px-2 py-0.5 rounded bg-surface-container font-semibold">EVIDENCIA 03</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Interconexión &amp; Protocolos IP</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Acredita la configuración correcta de tarjetas de red en modo Puente (Bridged) y NAT, verificación de tablas de enrutamiento y comprobación de paquetes perdidos mediante diagnósticos traceroute y ping.
+            </p>
+</div>
+</div>
+<!-- Evidencia 4 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="w-full h-56 rounded-lg bg-surface-container-high flex flex-col items-center justify-center p-space-md text-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 transition-transform duration-300" data-alt="High school technical students collaborating over a laptop coding prompt engineering instructions and building modern web pages with artificial intelligence interfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvr-YCdUgAiVfoz2wjn7YW_3Xvqd2Xrdu7aKSmDe1kt2JzYDJFbz5cDRxjWtBTn9jNbKzdHk0OhqXJbDkU-IPZU93jjwUN4Z09whFcyBUpt9JC0IUQ73rc1hSMgb8tXyjGMx6YOSsnB37dxtDgQ3lbKSHA1nmaqKb9rn2rrt9ngfsRho79J-eDHdL1qNkZXpLZsE0mKjmtUMrOFXrplzAR3CJtP3aPFk8UUrqNcso"/>
+<div class="relative z-10 flex flex-col items-center gap-space-xs p-space-sm rounded bg-surface-container-lowest/90 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[28px] text-secondary">smart_toy</span>
+<span class="font-label-code text-label-code font-bold text-on-surface">[Captura_Laboratorio_4: Prompt engineering y maquetación web]</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sesión práctica: Generación asistida de layouts técnicos y validación de sintaxis</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-badge text-label-badge px-2 py-0.5 rounded bg-surface-container font-semibold">EVIDENCIA 04</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Integración IA &amp; Publicación</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Refleja el flujo metodológico de formulación de prompts estructurados, refinamiento de código HTML/CSS, integración de documentación pedagógica y despliegue final en la nube pública.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 6: RECURSOS Y HERRAMIENTAS (#recursos) -->
+<section class="w-full py-space-xl bg-surface-container-lowest" id="recursos">
+<div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-xl">
+<!-- Encabezado -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-badge text-label-badge text-secondary font-bold uppercase">Ecosistema Tecnológico</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Recursos y Herramientas Utilizadas</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+          Catálogo del software, plataformas de autoría y modelos de inteligencia artificial explorados por los 11 equipos de 3.º Medio.
+        </p>
+</div>
+<!-- 3 Tarjetas Técnicas -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Tarjeta A: Creadores Web Investigados -->
+<div class="p-space-lg rounded-xl bg-surface shadow-sm flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">web</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Creadores Web Investigados</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Plataformas exploradas para el prototipado rápido y estructuración de sitios web técnicos accesibles.
+            </p>
+</div>
+<ul class="flex flex-col gap-space-xs pt-space-xs font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">check</span>
+<span><strong>Google Sites:</strong> Despliegue ágil con integración a Google Workspace institucional.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">check</span>
+<span><strong>Wix AI:</strong> Generación asistida de estructuras visuales y componentes interactivos.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">check</span>
+<span><strong>Canva Websites:</strong> Maquetación gráfica rápida y diseño de elementos visuales.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">check</span>
+<span><strong>WordPress / CMS:</strong> Estructura documental mediante gestores de contenido modular.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">check</span>
+<span><strong>Stitch Google:</strong> Experimentación con maquetaciones avanzadas de interfaz.</span>
+</li>
+</ul>
+</div>
+<!-- Tarjeta B: Inteligencia Artificial Aplicada -->
+<div class="p-space-lg rounded-xl bg-surface shadow-sm flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">psychology_alt</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Inteligencia Artificial Aplicada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Modelos de lenguaje grande (LLMs) utilizados como asistentes de código, diseño pedagógico y depuración.
+            </p>
+</div>
+<ul class="flex flex-col gap-space-xs pt-space-xs font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">bolt</span>
+<span><strong>ChatGPT (OpenAI):</strong> Redacción de escenarios de soporte y prompts de automatización.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">bolt</span>
+<span><strong>Google Gemini:</strong> Síntesis de normativas técnicas y generación de tablas comparativas.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">bolt</span>
+<span><strong>Microsoft Copilot:</strong> Asistencia en sintaxis de PowerShell y configuración Windows Server.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">bolt</span>
+<span><strong>DeepSeek:</strong> Razonamiento lógico en resolución de scripts de bash complejos.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">bolt</span>
+<span><strong>Claude (Anthropic):</strong> Revisión semántica, coherencia documental y pautas de accesibilidad.</span>
+</li>
+</ul>
+</div>
+<!-- Tarjeta C: Tecnologías y Sistemas Operativos -->
+<div class="p-space-lg rounded-xl bg-surface shadow-sm flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">terminal</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Tecnologías y Sistemas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Plataformas nativas sobre las cuales se ejecutaron los laboratorios prácticos y las pruebas de comando.
+            </p>
+</div>
+<ul class="flex flex-col gap-space-xs pt-space-xs font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">desktop_windows</span>
+<span><strong>Windows 10 / 11 Pro:</strong> Políticas de grupo (GPO), servicios SMB y visor de eventos.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">terminal</span>
+<span><strong>Linux (Ubuntu / Debian):</strong> Gestión de paquetes APT, daemon systemd y permisos chmod.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">layers</span>
+<span><strong>Oracle VirtualBox:</strong> Hipervisor open source con control de adaptadores de red.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">code</span>
+<span><strong>PowerShell &amp; Shell Bash:</strong> Intérpretes de comandos primarios para scripting.</span>
+</li>
+<li class="flex items-center gap-space-xs p-space-xs rounded bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px] text-secondary">dns</span>
+<span><strong>Servicios Nginx &amp; OpenSSH:</strong> Demostraciones de sockets de red y acceso remoto.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 7: BIBLIOGRAFÍA Y FUENTES TÉCNICAS (#bibliografia) -->
+<section class="w-full py-space-xl bg-surface" id="bibliografia">
+<div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-xl">
+<!-- Encabezado -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-badge text-label-badge text-secondary font-bold uppercase">Rigor Académico y Ética</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Bibliografía, Fuentes Oficiales y Declaración de IA</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+          Documentación técnica validada y compromisos éticos asumidos en el marco del programa pedagógico del INSUCO.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Lista de Fuentes Técnicas Oficiales -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<h3 class="font-title-md text-title-md text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">source</span>
+            Fuentes Técnicas Oficiales Consultadas
+          </h3>
+<div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Microsoft Learn: Windows Administration</span>
+<span class="font-label-badge text-label-badge text-secondary">OFICIAL</span>
+</div>
+<p>Manuales oficiales de administración de almacenamiento por particiones, arquitectura de servicios del kernel Windows NT y comandos de administración PowerShell.</p>
+<span class="font-label-code text-label-code text-on-surface-variant">learn.microsoft.com/es-es/windows-server</span>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-bold">The Linux Documentation Project (TLDP) &amp; Man Pages</span>
+<span class="font-label-badge text-label-badge text-secondary">POSIX</span>
+</div>
+<p>Guías canónicas de administración de procesos POSIX, manuales del núcleo (man pages sección 1 a 8), y control de permisos discrecionales en sistemas Unix-like.</p>
+<span class="font-label-code text-label-code text-on-surface-variant">tldp.org | man7.org/linux/man-pages</span>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Internet Engineering Task Force (IETF) - RFCs de Red</span>
+<span class="font-label-badge text-label-badge text-secondary">ESTÁNDAR</span>
+</div>
+<p>Especificaciones técnicas de direccionamiento IPv4 (RFC 791), subredes CIDR (RFC 4632) y estándares de autenticación y cifrado SSHv2 (RFC 4253).</p>
+<span class="font-label-code text-label-code text-on-surface-variant">datatracker.ietf.org</span>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Currículum Nacional Mineduc EMTP</span>
+<span class="font-label-badge text-label-badge text-secondary">CURRICULAR</span>
+</div>
+<p>Bases curriculares para la formación Técnico-Profesional en Especialidad Programación, módulo de Sistemas Operativos (2026).</p>
+<span class="font-label-code text-label-code text-on-surface-variant">curriculumnacional.mineduc.cl</span>
+</div>
+</div>
+</div>
+<!-- Declaración Ética de Uso de Modelos LLM -->
+<div class="lg:col-span-6 p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-md shadow-sm">
+<div class="flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[26px]">gavel</span>
+<h3 class="font-title-md text-title-md font-bold">Declaración de Ética y Metodología IA</h3>
+</div>
+<div class="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant leading-relaxed">
+<p>
+              En la especialidad de Programación del <strong>Instituto Superior de Comercio (INSUCO)</strong>, concebimos los modelos de Inteligencia Artificial generativa no como sustitutos del raciocinio ni como atajos automáticos, sino como <strong>herramientas avanzadas de amplificación cognitiva y asistencia técnica profesional</strong>.
+            </p>
+<p>
+              Cada estudiante y equipo de trabajo asumió el compromiso ético de:
+            </p>
+<ul class="flex flex-col gap-space-xs pl-space-md list-disc text-body-sm font-body-sm text-on-surface">
+<li><strong>Verificación empírica:</strong> Ningún comando o script sugerido por un modelo de lenguaje fue integrado a la web sin haber sido probado y verificado en la consola de laboratorio.</li>
+<li><strong>Transparencia de autoría:</strong> Identificar y citar las herramientas utilizadas (ChatGPT, Gemini, Copilot, etc.) en los repositorios de cada proyecto.</li>
+<li><strong>Mitigación de alucinaciones:</strong> Confrontar explicaciones conceptuales generadas por IA frente a la bibliografía técnica oficial de Microsoft Learn y el proyecto de documentación de Linux.</li>
+<li><strong>Criterio de seguridad:</strong> No introducir claves privadas, contraseñas de producción o credenciales institucionales en los prompts de plataformas públicas.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 8: CONTACTO Y CIERRE INSTITUCIONAL (#contacto) -->
+<section class="w-full py-space-xl bg-surface-container-lowest" id="contacto">
+<div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-xl">
+<!-- Tarjeta Institucional del Docente y Cátedra -->
+<div class="p-space-xl rounded-2xl bg-surface-container-low shadow-sm flex flex-col lg:flex-row gap-space-xl items-center justify-between">
+<div class="flex flex-col gap-space-sm max-w-2xl">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-space-xs rounded bg-surface-container-highest text-on-surface font-label-badge text-label-badge uppercase">INSUCO 2026</span>
+<span class="px-space-sm py-space-xs rounded bg-secondary text-on-secondary font-label-badge text-label-badge uppercase">Docencia Especializada</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">
+            Prof. Álvaro Tabilo
+          </h2>
+<p class="font-title-sm text-title-sm text-secondary font-semibold">
+            Cátedra de Sistemas Operativos · Especialidad de Programación EMTP
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            "La formación técnica profesional en programación adquiere valor genuino cuando los estudiantes trascienden la teoría pasiva para convertirse en arquitectos de sus propios entornos de cómputo. Este portal refleja la dedicación, pensamiento crítico y rigurosidad técnica de la cohorte de 3.º Medio 2026, preparados para liderar desafíos digitales con ética y solvencia."
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm font-label-code text-label-code text-on-surface-variant">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">mail</span> alvaro.tabilo@insuco.cl</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span> Laboratorio de Informática 3, INSUCO</span>
+</div>
+</div>
+<!-- Acciones Directas de Contacto / Consulta -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-md flex flex-col gap-space-md w-full lg:w-96 shrink-0">
+<span class="font-title-sm text-title-sm text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">forum</span>
+            Mesa de Ayuda Curricular
+          </span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            ¿Consultas sobre rúbricas, estado de enlaces grupales o agendamiento de defensas presenciales?
+          </p>
+<div class="flex flex-col gap-space-xs">
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-inverse-surface transition-colors" href="mailto:alvaro.tabilo@insuco.cl?subject=Consulta%20Proyecto%20Integrador%20Sistemas%20Operativos">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Contactar al Docente</span>
+</a>
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded bg-surface-container text-on-surface font-title-sm text-title-sm hover:bg-surface-container-high transition-colors" href="#proyectos">
+<span>Volver a los 11 Proyectos</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Cuadro de Ayuda para el Administrador / Reemplazo de URLs -->
+<div class="p-space-lg rounded-xl bg-primary-container text-on-primary flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs border-b border-surface-container-low/20">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">build</span>
+<span class="font-label-badge text-label-badge font-bold text-tertiary-fixed uppercase">Guía para el Administrador / Docente</span>
+</div>
+<span class="font-label-code text-label-code text-surface-container text-body-sm">Configuración de URLs finales</span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-container">
+          Para reemplazar los placeholders <code>[URL_GRUPO_1]</code> a <code>[URL_GRUPO_11]</code> por los dominios reales definitivos entregados por los alumnos (ej. Google Sites, GitHub Pages, Netlify), puedes copiar y ejecutar este script helper en la consola del navegador o sustituir las cadenas en el HTML:
+        </p>
+<div class="p-space-md rounded bg-primary text-surface-container font-label-code text-label-code overflow-x-auto select-all">
+          // Script helper de reemplazo dinámico de enlaces grupales:<br/>
+          const enlacesReales = {<br/>
+            1: "https://sites.google.com/insuco.cl/grupo1-so",<br/>
+            2: "https://sites.google.com/insuco.cl/grupo2-virtualizacion",<br/>
+            3: "https://sites.google.com/insuco.cl/grupo3-instalacion",<br/>
+            4: "https://sites.google.com/insuco.cl/grupo4-hardware",<br/>
+            5: "https://sites.google.com/insuco.cl/grupo5-redes",<br/>
+            6: "https://sites.google.com/insuco.cl/grupo6-servidores",<br/>
+            7: "https://sites.google.com/insuco.cl/grupo7-permisos-acl",<br/>
+            8: "https://sites.google.com/insuco.cl/grupo8-perifericos",<br/>
+            9: "https://sites.google.com/insuco.cl/grupo9-seguridad",<br/>
+            10: "https://sites.google.com/insuco.cl/grupo10-soporte-logs",<br/>
+            11: "https://sites.google.com/insuco.cl/grupo11-recursos-red"<br/>
+          };<br/>
+          for(let i=1; i&lt;=11; i++){<br/>
+            document.querySelectorAll(`a[href*="[URL_GRUPO_${i}]"]`).forEach(a =&gt; a.href = enlacesReales[i]);<br/>
+          }
+        </div>
+</div>
+</div>
+</section>
+<!-- Script Interactivo de Filtrado de Proyectos -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          const filter = button.getAttribute('data-filter');
+
+          // Actualizar estilo visual activo de botones
+          filterButtons.forEach(btn => {
+            btn.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+            btn.classList.add('text-on-surface-variant');
+          });
+          button.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+          button.classList.remove('text-on-surface-variant');
+
+          // Filtrar tarjetas
+          projectCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (filter === 'all' || category === filter || (filter === 'oa1' && category === 'ambos') || (filter === 'oa2' && category === 'ambos')) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-low shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full max-w-[1440px] mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface">INSUCO</span><span class="px-space-sm py-space-xs rounded bg-surface-container-highest text-on-surface font-label-badge text-label-badge">2026</span></div><p class="font-body-md text-body-md text-on-surface-variant">Instituto Superior de Comercio. Formación Técnica Profesional de excelencia en Informática y Desarrollo de Software.</p><span class="font-label-code text-label-code text-secondary">Especialidad Programación</span></div><div class="flex flex-col gap-space-sm"><span class="font-title-sm text-title-sm text-on-surface uppercase tracking-wider">Cátedra &amp; Módulo</span><p class="font-body-md text-body-md text-on-surface-variant">Sistemas Operativos 3° Medio. Estudio integral de procesos, memoria, arquitectura de kernel POSIX y sistemas de archivos concurrentes.</p><span class="font-body-sm text-body-sm text-on-surface-variant">Docente a cargo: <strong>Prof. Álvaro Tabilo</strong></span></div><div class="flex flex-col gap-space-sm"><span class="font-title-sm text-title-sm text-on-surface uppercase tracking-wider">Aviso Institucional</span><p class="font-body-sm text-body-sm text-on-surface-variant">Material pedagógico y técnico de carácter curricular oficial destinado exclusivamente a fines formativos para estudiantes de Educación Media Técnico-Profesional (EMTP).</p></div><div class="flex flex-col gap-space-sm"><span class="font-title-sm text-title-sm text-on-surface uppercase tracking-wider">Contacto Pedagógico</span><p class="font-body-sm text-body-sm text-on-surface-variant">Consultas curriculares, entrega de rúbricas y agendamiento de talleres prácticos de laboratorio de sistemas.</p><div class="flex flex-col gap-space-xs font-label-code text-label-code text-on-surface-variant"><span>alvaro.tabilo@insuco.cl</span><span>Departamento de Informática</span></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md bg-surface-container-low"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2026 Instituto Superior de Comercio (INSUCO). Especialidad de Programación. Todos los derechos reservados.</p><div class="flex items-center gap-space-md"><span class="font-label-badge text-label-badge text-on-surface-variant">SISTEMAS OPERATIVOS V2.6</span><span class="font-label-badge text-label-badge text-on-surface-variant">PLAN DE ESTUDIOS EMTP</span></div></div></div></footer></body></html>
